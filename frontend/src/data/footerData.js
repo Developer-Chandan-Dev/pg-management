@@ -1,0 +1,46 @@
+export const footerData = {
+  company: {
+    name: "Nextora",
+    description: "Simplifying PG management for a digital age. Bring your property online and connect with tenants effortlessly."
+  },
+  links: [
+    {
+      title: "Product",
+      items: [
+        { label: "Features", href: "#" },
+        { label: "Pricing", href: "#" },
+        { label: "Security", href: "#" },
+        { label: "Roadmap", href: "#" }
+      ]
+    },
+    {
+      title: "Company",
+      items: [
+        { label: "About Us", href: "#" },
+        { label: "Blog", href: "#" },
+        { label: "Careers", href: "#" },
+        { label: "Contact", href: "#" }
+      ]
+    },
+    {
+      title: "Legal",
+      items: [
+        { label: "Privacy Policy", href: "#" },
+        { label: "Terms of Service", href: "#" },
+        { label: "Cookie Policy", href: "#" },
+        { label: "GDPR", href: "#" }
+      ]
+    }
+  ],
+  social: [
+    { icon: "facebook", label: "Facebook", href: "#" },
+    { icon: "twitter", label: "Twitter", href: "#" },
+    { icon: "linkedin", label: "LinkedIn", href: "#" },
+    { icon: "instagram", label: "Instagram", href: "#" }
+  ],
+  contact: {
+    email: "support@nextora.com",
+    phone: "+91 98765 43210",
+    address: "India"
+  }
+};
