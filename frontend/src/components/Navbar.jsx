@@ -4,18 +4,20 @@ const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const navLinks = [
-    { label: 'Home', href: '#' },
-    { label: 'Features', href: '#' },
-    { label: 'Pricing', href: '#' },
-    { label: 'About', href: '#' },
-    { label: 'Contact', href: '#' }
+    { label: 'Home', href: '#home' },
+    { label: 'Features', href: '#features' },
+    { label: 'How It Works', href: '#how-it-works' },
+    { label: 'Benefits', href: '#benefits' },
+    { label: 'FAQ', href: '#faq' }
   ]
 
   return (
-    <header className="w-full bg-white shadow-sm">
+    <header className="w-full bg-white shadow-sm sticky top-0 z-50">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
         <div className="flex-shrink-0">
-          <span className="font-bold text-xl sm:text-2xl text-gray-900">Nextora.</span>
+          <a href="#home" className="font-bold text-xl sm:text-2xl text-gray-900 hover:text-[#f37141] transition-colors">
+            Nextora.
+          </a>
         </div>
 
         {/* Desktop Navigation */}

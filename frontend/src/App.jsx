@@ -12,12 +12,22 @@ function App() {
   return (
     <div className="bg-white">
       <Navbar />
-      <HeroSection />
+      <section id="home">
+        <HeroSection />
+      </section>
       <ProblemSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <BenefitsSection />
-      <FAQSection />
+      <section id="features">
+        <FeaturesSection />
+      </section>
+      <section id="how-it-works">
+        <HowItWorksSection />
+      </section>
+      <section id="benefits">
+        <BenefitsSection />
+      </section>
+      <section id="faq">
+        <FAQSection />
+      </section>
       <CTASection />
       <FooterSection />
     </div>

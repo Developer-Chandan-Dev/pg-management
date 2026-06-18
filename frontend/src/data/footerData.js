@@ -7,18 +7,18 @@ export const footerData = {
     {
       title: "Product",
       items: [
-        { label: "Features", href: "#" },
-        { label: "Pricing", href: "#" },
-        { label: "Security", href: "#" },
-        { label: "Roadmap", href: "#" }
+        { label: "Features", href: "#features" },
+        { label: "How It Works", href: "#how-it-works" },
+        { label: "Benefits", href: "#benefits" },
+        { label: "FAQ", href: "#faq" }
       ]
     },
     {
       title: "Company",
       items: [
+        { label: "Home", href: "#home" },
         { label: "About Us", href: "#" },
         { label: "Blog", href: "#" },
-        { label: "Careers", href: "#" },
         { label: "Contact", href: "#" }
       ]
     },
