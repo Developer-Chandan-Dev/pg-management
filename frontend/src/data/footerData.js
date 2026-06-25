@@ -16,10 +16,10 @@ export const footerData = {
     {
       title: "Company",
       items: [
-        { label: "Home", href: "#home" },
+        { label: "Home", href: "/" },
         { label: "About Us", href: "#" },
         { label: "Blog", href: "#" },
-        { label: "Contact", href: "#" }
+        { label: "Contact", href: "/contact" }
       ]
     },
     {

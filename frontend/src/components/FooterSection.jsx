@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import { footerData } from '../data/footerData'
 
 const FooterSection = () => {
@@ -44,12 +45,21 @@ const FooterSection = () => {
               <ul className="space-y-3">
                 {section.items.map((item) => (
                   <li key={item.label}>
-                    <a
-                      href={item.href}
-                      className="text-gray-400 hover:text-[#f37141] transition-colors duration-300 text-sm"
-                    >
-                      {item.label}
-                    </a>
+                    {item.href.startsWith('/') ? (
+                      <Link
+                        to={item.href}
+                        className="text-gray-400 hover:text-[#f37141] transition-colors duration-300 text-sm"
+                      >
+                        {item.label}
+                      </Link>
+                    ) : (
+                      <a
+                        href={item.href}
+                        className="text-gray-400 hover:text-[#f37141] transition-colors duration-300 text-sm"
+                      >
+                        {item.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
